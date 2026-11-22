@@ -1,39 +1,23 @@
 {
- "generated": "2026-11-21",
+ "generated": "2026-11-22",
  "stats": {
-  "fetched": 10453,
+  "fetched": 10458,
   "boards_ok": 47,
   "boards_failed": 7,
-  "matched": 1,
+  "matched": 0,
   "new": 0,
   "new_this_week": 0,
   "skipped_already_applied": 0
  },
  "errors": [
-  "DXC Technology (workday): RetryError: HTTPSConnectionPool(host='dxctechnology.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dxct",
   "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/CommBank_C",
-  "Telstra (workday): RetryError: HTTPSConnectionPool(host='telstra.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/telstra/Te",
-  "Motorola Solutions (workday): RetryError: HTTPSConnectionPool(host='motorolasolutions.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/",
-  "Visa (workday): RetryError: HTTPSConnectionPool(host='visa.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/visa/Visa_Ear",
+  "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/private_ad",
   "nbn (workday): RetryError: HTTPSConnectionPool(host='nbn.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nbn/nbncareers",
-  "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/private_ad"
+  "Telstra (workday): RetryError: HTTPSConnectionPool(host='telstra.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/telstra/Te",
+  "Visa (workday): RetryError: HTTPSConnectionPool(host='visa.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/visa/Visa_Ear",
+  "DXC Technology (workday): RetryError: HTTPSConnectionPool(host='dxctechnology.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dxct",
+  "Motorola Solutions (workday): RetryError: HTTPSConnectionPool(host='motorolasolutions.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/"
  ],
  "new": [],
- "all": [
-  {
-   "score": 9.0,
-   "category": "General program",
-   "company": "AEMO",
-   "title": "Expression of Interest - 2027/28 AEMO Internships ",
-   "location": "Adelaide, South Australia, Australia; Brisbane, Queensland, Australia; Hobart, Tasmania, Australia; Melbourne, Victoria, Australia; Norwest, New South Wales, Australia; Perth, Western Australia, Australia; Sydney, New South Wales, Australia",
-   "posted": "2026-09-22",
-   "first_seen": "2026-11-13",
-   "employment_type": "",
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4414221009",
-   "reasons": "early-career program (check for a tech stream); internship; location: melbourne",
-   "key": "6e7a31f1050fdc7b",
-   "source_id": "4414221009"
-  }
- ]
+ "all": []
 }
