@@ -1,23 +1,55 @@
 {
- "generated": "2026-11-24",
+ "generated": "2026-11-25",
  "stats": {
-  "fetched": 10419,
+  "fetched": 10434,
   "boards_ok": 47,
   "boards_failed": 7,
-  "matched": 0,
-  "new": 0,
-  "new_this_week": 0,
+  "matched": 1,
+  "new": 1,
+  "new_this_week": 1,
   "skipped_already_applied": 0
  },
  "errors": [
+  "DXC Technology (workday): RetryError: HTTPSConnectionPool(host='dxctechnology.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dxct",
+  "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/private_ad",
+  "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/CommBank_C",
   "nbn (workday): RetryError: HTTPSConnectionPool(host='nbn.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nbn/nbncareers",
   "Telstra (workday): RetryError: HTTPSConnectionPool(host='telstra.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/telstra/Te",
-  "DXC Technology (workday): RetryError: HTTPSConnectionPool(host='dxctechnology.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/dxct",
-  "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/CommBank_C",
-  "Motorola Solutions (workday): RetryError: HTTPSConnectionPool(host='motorolasolutions.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/",
-  "CommBank (workday): RetryError: HTTPSConnectionPool(host='cba.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cba/private_ad",
-  "Visa (workday): RetryError: HTTPSConnectionPool(host='visa.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/visa/Visa_Ear"
+  "Visa (workday): RetryError: HTTPSConnectionPool(host='visa.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/visa/Visa_Ear",
+  "Motorola Solutions (workday): RetryError: HTTPSConnectionPool(host='motorolasolutions.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/"
  ],
- "new": [],
- "all": []
+ "new": [
+  {
+   "score": 14.0,
+   "category": "Data / ML / AI",
+   "company": "IMC Trading",
+   "title": "SYD - 2027  - Machine Learning Intern",
+   "location": "Sydney,  Australia",
+   "posted": "2026-11-24",
+   "first_seen": "2026-11-25",
+   "employment_type": "",
+   "source": "greenhouse",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4982344101",
+   "reasons": "data / ml / ai; internship; mentions machine learning; posted this week",
+   "key": "28357886b3efdec4",
+   "source_id": "4982344101"
+  }
+ ],
+ "all": [
+  {
+   "score": 14.0,
+   "category": "Data / ML / AI",
+   "company": "IMC Trading",
+   "title": "SYD - 2027  - Machine Learning Intern",
+   "location": "Sydney,  Australia",
+   "posted": "2026-11-24",
+   "first_seen": "2026-11-25",
+   "employment_type": "",
+   "source": "greenhouse",
+   "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4982344101",
+   "reasons": "data / ml / ai; internship; mentions machine learning; posted this week",
+   "key": "28357886b3efdec4",
+   "source_id": "4982344101"
+  }
+ ]
 }
