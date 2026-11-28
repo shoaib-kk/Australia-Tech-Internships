@@ -4,7 +4,7 @@
 
 **Software · Data & AI · Cloud · Cyber · IT** internships, vacationer programs, cadetships and graduate roles across Sydney, Melbourne, Brisbane, Perth, Adelaide and Canberra, checked every day straight from employer career sites.
 
-![open roles](https://img.shields.io/badge/open_roles-1-2ea44f) ![companies](https://img.shields.io/badge/companies-1-blue) ![new this week](https://img.shields.io/badge/new_this_week-1-orange) ![updated](https://img.shields.io/badge/updated-2026--11--27-lightgrey)
+![open roles](https://img.shields.io/badge/open_roles-0-2ea44f) ![companies](https://img.shields.io/badge/companies-0-blue) ![new this week](https://img.shields.io/badge/new_this_week-0-orange) ![updated](https://img.shields.io/badge/updated-2026--11--28-lightgrey)
 
 ⭐ **Star this repo** so it's here when applications open &nbsp;·&nbsp; 🙏 **Found a role we missed? [Add it in a minute](https://github.com/shoaib-kk/Australia-Tech-Internships/issues/new?template=add-role.yml)**
 
@@ -14,31 +14,23 @@
 
 ### Browse by category
 
-- 🤖 **[Data, ML & AI](#data)** (1)
 
 📅 **[When do applications open?](APPLICATION_CALENDAR.md)**: the yearly timeline for Australian internships and grad programs.
 
 ---
 
-<a id="data"></a>
-
-## 🤖 Data, ML & AI
-
-| Company | Role | Type | Location | Posted | Apply |
-|---|---|---|---|---|:---:|
-| **IMC Trading** | SYD - 2027  - Machine Learning Intern 🆕 | Internship | Sydney | 2026-11-24 | [![Apply](https://img.shields.io/badge/Apply-2ea44f?style=flat-square)](https://job-boards.eu.greenhouse.io/imc/jobs/4982344101) |
-
-[⬆ Back to top](#)
+_No open roles right now. Star the repo and check back._
 
 ---
 
 <a id="closed"></a>
 
 <details>
-<summary><b>🗄️ Closed roles from 2026 (4)</b>: useful for knowing who hires and when. Cleared at the end of the year.</summary>
+<summary><b>🗄️ Closed roles from 2026 (5)</b>: useful for knowing who hires and when. Cleared at the end of the year.</summary>
 
 | Company | Role | Type | First seen | Last seen | Link |
 |---|---|---|---|---|:---:|
+| IMC Trading | SYD - 2027  - Machine Learning Intern | Internship | 2026-11-25 | 2026-11-25 | [link](https://job-boards.eu.greenhouse.io/imc/jobs/4982344101) |
 | AEMO | Expression of Interest - 2027/28 AEMO Internships | Internship | 2026-11-13 | 2026-11-21 | [link](https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4414221009) |
 | Lorikeet | Forward Deployed Engineer Intern | Internship | 2026-11-13 | 2026-11-17 | [link](https://jobs.ashbyhq.com/Lorikeet/62f54845-4529-4562-aa9b-24a95c46b0c0) |
 | RecordPoint | Graduate Software Engineer | Graduate | 2026-11-13 | 2026-11-15 | [link](https://jobs.lever.co/recordpoint/65811c7e-96fc-4c9f-aca9-05a935f3e971) |
