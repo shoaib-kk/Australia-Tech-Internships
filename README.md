@@ -4,7 +4,7 @@
 
 **Software · Data & AI · Cloud · Cyber · IT** internships, vacationer programs, cadetships and graduate roles across Sydney, Melbourne, Brisbane, Perth, Adelaide and Canberra, checked every day straight from employer career sites.
 
-![open roles](https://img.shields.io/badge/open_roles-0-2ea44f) ![companies](https://img.shields.io/badge/companies-0-blue) ![new this week](https://img.shields.io/badge/new_this_week-0-orange) ![updated](https://img.shields.io/badge/updated-2026--12--14-lightgrey)
+![open roles](https://img.shields.io/badge/open_roles-1-2ea44f) ![companies](https://img.shields.io/badge/companies-1-blue) ![new this week](https://img.shields.io/badge/new_this_week-1-orange) ![updated](https://img.shields.io/badge/updated-2026--12--16-lightgrey)
 
 ⭐ **Star this repo** so it's here when applications open &nbsp;·&nbsp; 🙏 **Found a role we missed? [Add it in a minute](https://github.com/shoaib-kk/Australia-Tech-Internships/issues/new?template=add-role.yml)**
 
@@ -14,12 +14,23 @@
 
 ### Browse by category
 
+- 🎓 **[Graduate & Intern Programs (multiple streams)](#programs)** (1)
 
 📅 **[When do applications open?](APPLICATION_CALENDAR.md)**: the yearly timeline for Australian internships and grad programs.
 
 ---
 
-_No open roles right now. Star the repo and check back._
+<a id="programs"></a>
+
+## 🎓 Graduate & Intern Programs (multiple streams)
+
+> Broad programs whose title doesn't name a stream. Most of these include technology, data or cyber streams.
+
+| Company | Role | Type | Location | Posted | Apply |
+|---|---|---|---|---|:---:|
+| **DXC Technology** | DXC Graduate Programme - Newcastle 🆕 | Graduate | Newcastle | 2026-12-15 | [![Apply](https://img.shields.io/badge/Apply-2ea44f?style=flat-square)](https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/GBR---NBL---NEWCASTLE-UPON-TYNE/DXC-Graduate-Programme---Newcastle_51596329) |
+
+[⬆ Back to top](#)
 
 ---
 
