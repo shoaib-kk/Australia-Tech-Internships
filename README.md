@@ -4,7 +4,7 @@
 
 **Software · Data & AI · Cloud · Cyber · IT** internships, vacationer programs, cadetships and graduate roles across Sydney, Melbourne, Brisbane, Perth, Adelaide and Canberra, checked every day straight from employer career sites.
 
-![open roles](https://img.shields.io/badge/open_roles-1-2ea44f) ![companies](https://img.shields.io/badge/companies-1-blue) ![new this week](https://img.shields.io/badge/new_this_week-1-orange) ![updated](https://img.shields.io/badge/updated-2026--12--18-lightgrey)
+![open roles](https://img.shields.io/badge/open_roles-0-2ea44f) ![companies](https://img.shields.io/badge/companies-0-blue) ![new this week](https://img.shields.io/badge/new_this_week-0-orange) ![updated](https://img.shields.io/badge/updated-2026--12--19-lightgrey)
 
 ⭐ **Star this repo** so it's here when applications open &nbsp;·&nbsp; 🙏 **Found a role we missed? [Add it in a minute](https://github.com/shoaib-kk/Australia-Tech-Internships/issues/new?template=add-role.yml)**
 
@@ -14,33 +14,23 @@
 
 ### Browse by category
 
-- 🎓 **[Graduate & Intern Programs (multiple streams)](#programs)** (1)
 
 📅 **[When do applications open?](APPLICATION_CALENDAR.md)**: the yearly timeline for Australian internships and grad programs.
 
 ---
 
-<a id="programs"></a>
-
-## 🎓 Graduate & Intern Programs (multiple streams)
-
-> Broad programs whose title doesn't name a stream. Most of these include technology, data or cyber streams.
-
-| Company | Role | Type | Location | Posted | Apply |
-|---|---|---|---|---|:---:|
-| **DXC Technology** | DXC Graduate Programme - Newcastle 🆕 | Graduate | Newcastle | 2026-12-15 | [![Apply](https://img.shields.io/badge/Apply-2ea44f?style=flat-square)](https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/GBR---NBL---NEWCASTLE-UPON-TYNE/DXC-Graduate-Programme---Newcastle_51596329) |
-
-[⬆ Back to top](#)
+_No open roles right now. Star the repo and check back._
 
 ---
 
 <a id="closed"></a>
 
 <details>
-<summary><b>🗄️ Closed roles from 2026 (6)</b>: useful for knowing who hires and when. Cleared at the end of the year.</summary>
+<summary><b>🗄️ Closed roles from 2026 (7)</b>: useful for knowing who hires and when. Cleared at the end of the year.</summary>
 
 | Company | Role | Type | First seen | Last seen | Link |
 |---|---|---|---|---|:---:|
+| DXC Technology | DXC Graduate Programme - Newcastle | Graduate | 2026-12-16 | 2026-12-16 | [link](https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/GBR---NBL---NEWCASTLE-UPON-TYNE/DXC-Graduate-Programme---Newcastle_51596329) |
 | NCS Australia | Graduate Data Engineers | Graduate | 2026-12-04 | 2026-12-06 | [link](https://jobs.smartrecruiters.com/NCSAustralia/6000000001629260) |
 | IMC Trading | SYD - 2027  - Machine Learning Intern | Internship | 2026-11-25 | 2026-11-25 | [link](https://job-boards.eu.greenhouse.io/imc/jobs/4982344101) |
 | AEMO | Expression of Interest - 2027/28 AEMO Internships | Internship | 2026-11-13 | 2026-11-21 | [link](https://job-boards.greenhouse.io/australianenergymarketoperator/jobs/4414221009) |
