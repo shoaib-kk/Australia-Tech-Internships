@@ -4,7 +4,7 @@
 
 **Software · Data & AI · Cloud · Cyber · IT** internships, vacationer programs, cadetships and graduate roles across Sydney, Melbourne, Brisbane, Perth, Adelaide and Canberra, checked every day straight from employer career sites.
 
-![open roles](https://img.shields.io/badge/open_roles-2-2ea44f) ![companies](https://img.shields.io/badge/companies-2-blue) ![new this week](https://img.shields.io/badge/new_this_week-1-orange) ![updated](https://img.shields.io/badge/updated-2026--12--28-lightgrey)
+![open roles](https://img.shields.io/badge/open_roles-2-2ea44f) ![companies](https://img.shields.io/badge/companies-2-blue) ![new this week](https://img.shields.io/badge/new_this_week-0-orange) ![updated](https://img.shields.io/badge/updated-2026--12--29-lightgrey)
 
 ⭐ **Star this repo** so it's here when applications open &nbsp;·&nbsp; 🙏 **Found a role we missed? [Add it in a minute](https://github.com/shoaib-kk/Australia-Tech-Internships/issues/new?template=add-role.yml)**
 
@@ -28,7 +28,7 @@
 
 | Company | Role | Type | Location | Posted | Apply |
 |---|---|---|---|---|:---:|
-| **Heidi Health** | Growth Intern (3 months) 🆕 | Internship | Melbourne, Remote | 2026-12-21 | [![Apply](https://img.shields.io/badge/Apply-2ea44f?style=flat-square)](https://jobs.ashbyhq.com/heidihealth.com.au/7cb4a529-cf81-4544-8bf4-af9fbeca509a) |
+| **Heidi Health** | Growth Intern (3 months) | Internship | Melbourne, Remote | 2026-12-21 | [![Apply](https://img.shields.io/badge/Apply-2ea44f?style=flat-square)](https://jobs.ashbyhq.com/heidihealth.com.au/7cb4a529-cf81-4544-8bf4-af9fbeca509a) |
 | **DXC Technology** | DXC Graduate Programme - Newcastle | Graduate | Newcastle | 2026-12-18 | [![Apply](https://img.shields.io/badge/Apply-2ea44f?style=flat-square)](https://dxctechnology.wd1.myworkdayjobs.com/en-US/DXCJobs/job/GBR---NBL---NEWCASTLE-UPON-TYNE/DXC-Graduate-Programme---Newcastle_51596329) |
 
 [⬆ Back to top](#)
