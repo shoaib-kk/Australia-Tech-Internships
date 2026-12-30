@@ -1,6 +1,6 @@
-# Tech internship & grad openings - 2026-12-29
+# Tech internship & grad openings - 2026-12-30
 
-**0 new** in the last 7 days · 1 matching roles open in total · 10125 postings scanned from 47 boards.
+**0 new** in the last 7 days · 1 matching roles open in total · 10091 postings scanned from 47 boards.
 
 ## New in the last 7 days
 
